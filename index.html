@@ -1,11 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>skibidi</p>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Alex<span>.</span></a>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+        <button id="menu-toggle" class="hamburger" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="subtitle">Hi, my name is</p>
+      <h1>Alex Rivera.</h1>
+      <h2>I build things for the web.</h2>
+      <p class="description">
+        I'm a software developer and designer specializing in building accessible, 
+        human-centered digital experiences.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hello! I'm Alex, a passionate creator based in San Francisco. I enjoy turning 
+            complex problems into simple, beautiful, and intuitive designs.
+          </p>
+          <p>
+            When I'm not coding, you can find me hiking, reading sci-fi novels, or 
+            experimenting with specialty coffee recipes.
+          </p>
+          <h3>Technologies I work with:</h3>
+          <ul class="skills-list">
+            <li>HTML5 & CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React & Next.js</li>
+            <li>Node.js</li>
+            <li>UI/UX Design</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <!-- Replace this div with an <img> tag for your photo -->
+          <div class="image-placeholder">Your Photo Here</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-content">
+            <h3>TaskFlow App</h3>
+            <p>A minimalist productivity application designed to help remote teams manage daily sprints effortlessly.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">Live Demo →</a>
+              <a href="#" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-content">
+            <h3>WeatherPulse</h3>
+            <p>Real-time weather dashboard featuring 7-day forecasts, air quality indexes, and interactive radar maps.</p>
+            <div class="tags">
+              <span>API</span>
+              <span>JavaScript</span>
+              <span>CSS Grid</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">Live Demo →</a>
+              <a href="#" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-content">
+            <h3>DevBlog CMS</h3>
+            <p>A lightweight, markdown-powered blogging platform built for speed and clean typography.</p>
+            <div class="tags">
+              <span>Node.js</span>
+              <span>Markdown</span>
+              <span>HTML5</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">Live Demo →</a>
+              <a href="#" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p>Have a question or want to work together? Leave a message below!</p>
+      
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Jane Doe">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="jane@example.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required placeholder="Hello Alex..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
