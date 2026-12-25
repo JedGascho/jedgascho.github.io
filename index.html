@@ -1,178 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Rivera | Personal Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jed Gascho</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+                        sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: '#FAF9F6',
+                        ink: '#222222',
+                        muted: '#5A5A5A',
+                        accent: '#2F4858',
+                        line: '#E5E2DC',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
+<body class="bg-paper text-ink font-sans antialiased leading-relaxed">
 
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="logo">Alex<span>.</span></a>
-      <nav>
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
-        <button id="menu-toggle" class="hamburger" aria-label="Toggle Menu">☰</button>
-      </div>
-    </div>
-  </header>
+    <!-- Header -->
+    <header class="sticky top-0 z-10 bg-paper/95 backdrop-blur-sm max-w-3xl mx-auto px-6 py-6 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-4 border-b border-line">
+        <a href="#about" class="font-serif text-2xl font-normal tracking-tight text-ink hover:text-accent transition-colors">
+            Jed Gascho
+        </a>
+        <nav class="flex items-center gap-6 text-sm text-muted">
+            <a href="#about" class="hover:text-ink transition-colors">About</a>
+            <a href="#origami" class="hover:text-ink transition-colors">Origami</a>
+            <a href="#math" class="hover:text-ink transition-colors">Math</a>
+        </nav>
+    </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-content">
-      <p class="subtitle">Hi, my name is</p>
-      <h1>Alex Rivera.</h1>
-      <h2>I build things for the web.</h2>
-      <p class="description">
-        I'm a software developer and designer specializing in building accessible, 
-        human-centered digital experiences.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-      </div>
-    </div>
-  </section>
+    <main class="max-w-3xl mx-auto px-6">
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            Hello! I'm Alex, a passionate creator based in San Francisco. I enjoy turning 
-            complex problems into simple, beautiful, and intuitive designs.
-          </p>
-          <p>
-            When I'm not coding, you can find me hiking, reading sci-fi novels, or 
-            experimenting with specialty coffee recipes.
-          </p>
-          <h3>Technologies I work with:</h3>
-          <ul class="skills-list">
-            <li>HTML5 & CSS3</li>
-            <li>JavaScript (ES6+)</li>
-            <li>React & Next.js</li>
-            <li>Node.js</li>
-            <li>UI/UX Design</li>
-            <li>Git & GitHub</li>
-          </ul>
-        </div>
-        <div class="about-image">
-          <!-- Replace this div with an <img> tag for your photo -->
-          <div class="image-placeholder">Your Photo Here</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="section bg-alt">
-    <div class="container">
-      <h2 class="section-title">Featured Projects</h2>
-      <div class="projects-grid">
-        
-        <!-- Project 1 -->
-        <article class="project-card">
-          <div class="project-content">
-            <h3>TaskFlow App</h3>
-            <p>A minimalist productivity application designed to help remote teams manage daily sprints effortlessly.</p>
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
+        <!-- About Section -->
+        <section id="about" class="py-14 border-b border-line scroll-mt-24">
+            <h1 class="font-serif text-xl font-normal text-ink mb-5">About</h1>
+            <div class="space-y-4 text-base text-muted max-w-2xl">
+                <p>
+                    I am currently a junior at the University of Michigan studying mathematics and philosophy. I am currently interested in the overlap between origami and mathematics, especially in the form of tessellation and kinetic models.
+                </p>
+                <p class="pt-2 text-sm text-ink">
+                    Contact: <a href="mailto:jedg@umich.edu" class="text-accent underline underline-offset-4 hover:opacity-80">jedg@umich.edu</a>
+                </p>
             </div>
-            <div class="project-links">
-              <a href="#" target="_blank">Live Demo →</a>
-              <a href="#" target="_blank">GitHub →</a>
+        </section>
+
+        <!-- Origami Section -->
+        <section id="origami" class="py-14 border-b border-line scroll-mt-24">
+            <h2 class="font-serif text-xl font-normal text-ink mb-8">Origami</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10">
+                <!-- Origami 1 -->
+                <figure>
+                    <div class="aspect-square rounded-lg bg-[#F2F0EB] border border-line overflow-hidden">
+                        <img
+                            src="origami/roman church floor tiling - eric gjerde.jpeg"
+                            alt="Roman Church Floor Tiling - Eric Gjerde"
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/600x600/F2F0EB/2F4858?text=Origami+1'"
+                        >
+                    </div>
+                    <figcaption class="mt-3">
+                        <p class="font-serif text-base text-ink">Roman Church Floor Tiling</p>
+                        <p class="text-sm text-muted">Eric Gjerde</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Origami 2 -->
+                <figure>
+                    <div class="aspect-square rounded-lg bg-[#F2F0EB] border border-line overflow-hidden">
+                        <img
+                            src="origami/negative space stars - eric gjerde.jpeg"
+                            alt="Negative Space Stars - Eric Gjerde"
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/600x600/F2F0EB/2F4858?text=Origami+2'"
+                        >
+                    </div>
+                    <figcaption class="mt-3">
+                        <p class="font-serif text-base text-ink">Negative Space Stars</p>
+                        <p class="text-sm text-muted">Eric Gjerde</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Origami 3 -->
+                <figure>
+                    <div class="aspect-square rounded-lg bg-[#F2F0EB] border border-line overflow-hidden">
+                        <img
+                            src="origami/pinwheel - eric gjerde.jpeg"
+                            alt="Pinwheel - Eric Gjerde"
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/600x600/F2F0EB/2F4858?text=Origami+3'"
+                        >
+                    </div>
+                    <figcaption class="mt-3">
+                        <p class="font-serif text-base text-ink">Pinwheel</p>
+                        <p class="text-sm text-muted">Eric Gjerde</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Origami 4 -->
+                <figure>
+                    <div class="aspect-square rounded-lg bg-[#F2F0EB] border border-line overflow-hidden">
+                        <img
+                            src="origami/untitled - jed gascho.jpeg"
+                            alt="Untitled - Jed Gascho"
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/600x600/F2F0EB/2F4858?text=Origami+4'"
+                        >
+                    </div>
+                    <figcaption class="mt-3">
+                        <p class="font-serif text-base text-ink">Untitled</p>
+                        <p class="text-sm text-muted">Jed Gascho</p>
+                    </figcaption>
+                </figure>
             </div>
-          </div>
-        </article>
+        </section>
 
-        <!-- Project 2 -->
-        <article class="project-card">
-          <div class="project-content">
-            <h3>WeatherPulse</h3>
-            <p>Real-time weather dashboard featuring 7-day forecasts, air quality indexes, and interactive radar maps.</p>
-            <div class="tags">
-              <span>API</span>
-              <span>JavaScript</span>
-              <span>CSS Grid</span>
+        <!-- Math Section -->
+        <section id="math" class="py-14 scroll-mt-24">
+            <h2 class="font-serif text-xl font-normal text-ink mb-8">Math</h2>
+
+            <div class="space-y-8">
+                <!-- Note 2 -->
+                <article class="space-y-1.5">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="font-serif text-lg text-ink">
+                            <a
+                                href="papers/Spring%20Into%20Action.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="hover:text-accent transition-colors"
+                            >
+                                Spring Into Action Analysis
+                            </a>
+                        </h3>
+                        <span class="text-xs text-muted">2026</span>
+                    </div>
+                    <p class="text-sm text-muted max-w-2xl">
+                        Undergraduate REU paper modeling the behavior of the kinetic origami model, "Spring into Action"
+                    </p>
+                </article>
             </div>
-            <div class="project-links">
-              <a href="#" target="_blank">Live Demo →</a>
-              <a href="#" target="_blank">GitHub →</a>
-            </div>
-          </div>
-        </article>
+        </section>
 
-        <!-- Project 3 -->
-        <article class="project-card">
-          <div class="project-content">
-            <h3>DevBlog CMS</h3>
-            <p>A lightweight, markdown-powered blogging platform built for speed and clean typography.</p>
-            <div class="tags">
-              <span>Node.js</span>
-              <span>Markdown</span>
-              <span>HTML5</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank">Live Demo →</a>
-              <a href="#" target="_blank">GitHub →</a>
-            </div>
-          </div>
-        </article>
+    </main>
 
-      </div>
-    </div>
-  </section>
+    <!-- Footer -->
+    <footer class="max-w-3xl mx-auto px-6 py-10 mt-4 border-t border-line text-sm text-muted flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <p>© 2026 Jed Gascho</p>
+        <a href="mailto:jedg@umich.edu" class="hover:text-ink transition-colors">jedg@umich.edu</a>
+    </footer>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container contact-container">
-      <h2 class="section-title">Get In Touch</h2>
-      <p>Have a question or want to work together? Leave a message below!</p>
-      
-      <form id="contact-form" class="contact-form">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" required placeholder="Jane Doe">
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" required placeholder="jane@example.com">
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" rows="5" required placeholder="Hello Alex..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-        <p id="form-status" class="form-status"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-content">
-      <p>&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
-      <div class="social-links">
-        <a href="#" target="_blank">GitHub</a>
-        <a href="#" target="_blank">LinkedIn</a>
-        <a href="#" target="_blank">Twitter</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
